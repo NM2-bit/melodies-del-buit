@@ -88,7 +88,7 @@ The measured pressure is processed by the Arduino Nano and converted into a musi
 
 The system uses pressure intervals of 2 hPa to determine changes in the musical sequence. Each pressure step corresponds to a change in the assigned note index.
 
-The note index is then used to select a frequency from the programmed six-note musical sequence, which follows a cyclic order.
+The note index is then used to select a frequency from the programmed 14-position musical sequence, which follows a cyclic order and contains seven distinct frequencies.
 
 ### 4.4. Sound generation
 
