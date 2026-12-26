@@ -36,12 +36,12 @@ These datasets provide the basis for analysing the probe's behaviour and the atm
 
 ## Repository contents
 
-- `code/` — Arduino source code used in the sonification system.
-- `flight-data/` — recorded sensor, sonification, GPS, and telemetry datasets.
-- `documentation/` — technical explanations, system design, and experimental testing.
-- `results/` — graphs and analysis of flight measurements.
-- `media/` — photographs and audiovisual documentation of the project.
-
+- [`code/`](code/) — Arduino source code used in the sonification system.
+- [`flight-data/`](flight-data/) — recorded sensor, sonification, GPS, and telemetry datasets.
+- [`documentation/`](documentation/) — technical explanations, system design, experimental testing, and technical challenges.
+- [`results/`](results/) — graphs and analysis of flight measurements.
+- [`media/`](media/) — photographs and audiovisual documentation of the project.
+  
 ## Technical limitations
 
 The BMP280 sensor has a manufacturer-specified pressure measurement range of approximately 300–1100 hPa. Some measurements recorded during the stratospheric flight fell outside this range.
