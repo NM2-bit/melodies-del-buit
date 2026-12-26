@@ -70,8 +70,26 @@ Although the full interview initially planned did not take place as expected, th
 
 This provided another opportunity to introduce the project to a local audience.
 
-## 3. Project Documentation
+## 3. Project Videos
 
-Additional audiovisual material, including project videos and social media publications, is documented through the project's online channels.
+The project is documented through audiovisual material showing its development, scientific objectives and flight operations.
+
+### 3.1. Project Presentation
+
+A presentation video introducing *Melodies del buit*, its scientific motivation, objectives and experimental approach.
+
+[Watch the presentation video on Instagram](LINK_TO_VIDEO)
+
+### 3.2. Launch Summary
+
+A video summarising the launch operation, the flight and the recovery of the stratospheric probe.
+
+[Watch the launch summary on Instagram](LINK_TO_VIDEO)
+
+## 4. Social Media
+
+The project also shares updates, photographs and audiovisual material through its Instagram account.
+
+- **Instagram:** [@santboi_espacial](https://www.instagram.com/santboi_espacial/)
 
 
