@@ -64,13 +64,13 @@ Each problem required testing, troubleshooting and, in several cases, modificati
 Initially, recovering from these interruptions required manually restarting the system, which was not a viable solution for an autonomous flight.
 
 **Solution:** Several software protection mechanisms were introduced:
-- Pressure-range validation.
-- Filtering of sensor readings.
-- Detection of consecutive incorrect readings.
-- Automatic sensor restart.
-- Automatic restart after a period without valid data.
 
-The later program version incorporated a five-reading moving average, a restart after five consecutive invalid readings, and a restart after five seconds without valid data.
+- Pressure-range validation to reject readings outside the configured limits.
+- Filtering of invalid pressure readings.
+- Automatic detection of data interruptions.
+- Automatic sensor reinitialisation after five seconds without valid data.
+
+The final program used a timeout mechanism to detect when valid sensor data stopped arriving and attempted to recover the BMP280 without requiring manual intervention.
 
 **Result:** The system could recover from interruptions without requiring manual intervention.
 
@@ -114,4 +114,4 @@ The main improvements included:
 
 These modifications addressed the main difficulties encountered during development and helped prepare the system for the final stratospheric flight.
 
-*For further details, see Annex 5: Errors and Modifications in the project report.*
+
