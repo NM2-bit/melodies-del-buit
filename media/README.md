@@ -84,7 +84,7 @@ A presentation video introducing *Melodies del buit*, its scientific motivation,
 
 A video summarising the launch operation, the flight and the recovery of the stratospheric probe.
 
-[Watch the launch summary on Instagram](https://drive.google.com/file/d/1ItpWWpwOGNxfZRJU--YOmrCA7TbczkzM/view?usp=sharing)
+[Watch the launch summary video](https://drive.google.com/file/d/1ItpWWpwOGNxfZRJU--YOmrCA7TbczkzM/view?usp=sharing)
 
 ## 4. Social Media
 
